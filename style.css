@@ -223,71 +223,309 @@ section, .skills, .projects, .timeline-tree {
 }
 
 
-.about{
-    color: white;
-    justify-content: space-between;
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-    
-    
-   
-    
+/* =====================================
+   ABOUT / HERO SECTION
+===================================== */
+
+.about {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+  padding: 110px 25px 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  color: #ffffff;
+  background: transparent;
+
+  scroll-margin-top: 90px;
 }
+
+
+/* =====================================
+   ABOUT CONTENT
+===================================== */
 
 .about-contents {
-    margin: 50px;
+  width: 100%;
+  max-width: 850px;
+  margin: 0;
 }
 
 
-.about h2{
-    background: linear-gradient(135deg, #8be784, #bc153c);
-    font-size: clamp(1.5rem, 5vw, 3rem);
-    background-clip: text;
-    font-family: montserrat;
-    opacity: 1;
-    color:transparent;
-    font-weight:900;
-    
+/* Small Introduction Label */
+
+.about-label {
+  display: inline-block;
+
+  margin-bottom: 20px;
+
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+  color: #87cefa;
 }
+
+
+/* Main Introduction */
+
+.about h1 {
+  font-size: clamp(22px, 3vw, 36px);
+  font-weight: 500;
+
+  line-height: 1.4;
+  margin-bottom: 15px;
+
+  color: #f0fbff;
+}
+
+
+/* Name Highlight */
+
+.about .name {
+  color: #87cefa;
+  font-weight: 700;
+}
+
+
+/* Developer Title */
+
+.about h2 {
+  font-family: 'Montserrat', sans-serif;
+
+  font-size: clamp(25px, 4vw, 45px);
+  font-weight: 900;
+
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+
+  margin-bottom: 25px;
+
+  background: linear-gradient(
+    135deg,
+    #e0f7ff,
+    #87cefa,
+    #00ffd5
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+
+/* About Description */
 
 .about h3 {
-   opacity: 1;
-  
-}
-.dev{
-   max-width: 100%;
-   height: auto;
-   
+  font-family: 'Montserrat', sans-serif;
+
+  font-size: 15px;
+  font-weight: 400;
+
+  line-height: 1.9;
+
+  color: #c5d8e2;
+
+  max-width: 750px;
+
+  margin-bottom: 30px;
 }
 
-.dev img{
-    width: 400px ;
-    height: auto;
-    border-radius: 30px;
-    margin-right: 50px;
+
+/* =====================================
+   RESUME BUTTON
+===================================== */
+
+.about-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
-.modern-button {
-  cursor:url('web-images/cursor.png') 0 0, auto ;
-  display: inline-block;
-  padding: 4.875px 9.75px;
+
+/* Icy Glass Button */
+
+.resume-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 11px 20px;
+
+  font-family: 'Courier New', Courier, monospace;
   font-size: 13px;
   font-weight: 600;
-  color: #ffffff;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  border: none;
-  border-radius: 5px;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+
+  color: #e0f7ff;
   text-decoration: none;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  background: rgba(135, 206, 250, 0.15);
+
+  border: 1.5px solid #87cefa;
+  border-radius: 8px;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 0 5px rgba(135, 206, 250, 0.35),
+    inset 0 0 3px rgba(255, 255, 255, 0.1);
+
+  cursor: url('web-images/cursor.png') 0 0, pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
-.modern-button:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+
+/* Resume Button Hover */
+
+.resume-button:hover {
+  color: #00ffd5;
+
+  background: rgba(135, 206, 250, 0.25);
+
+  border-color: #00ffd5;
+
+  box-shadow:
+    0 0 8px rgba(0, 255, 213, 0.35),
+    inset 0 0 4px rgba(255, 255, 255, 0.15);
 }
 
+
+/* Keyboard Accessibility */
+
+.resume-button:focus-visible {
+  outline: 2px solid #00ffd5;
+  outline-offset: 4px;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 991.98px) {
+
+  .about {
+    padding: 100px 25px 60px;
+  }
+
+  .about-contents {
+    max-width: 100%;
+  }
+
+  .about h2 {
+    font-size: clamp(26px, 4.5vw, 38px);
+  }
+
+  .about h3 {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 650px) {
+
+  .about {
+    padding: 100px 18px 45px;
+
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+  .about-contents {
+    width: 100%;
+    margin: 0;
+  }
+
+  .about-label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+  }
+
+  .about h1 {
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+
+  .about .name {
+    display: inline;
+  }
+
+  .about h2 {
+    font-size: clamp(24px, 7vw, 32px);
+    line-height: 1.25;
+
+    margin-bottom: 20px;
+
+    overflow-wrap: break-word;
+  }
+
+  .about h3 {
+    font-size: 13px;
+    line-height: 1.85;
+
+    margin-bottom: 25px;
+  }
+
+  .about-actions {
+    width: 100%;
+  }
+
+  .resume-button {
+    padding: 10px 16px;
+    font-size: 12px;
+    border-radius: 7px;
+  }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE DEVICES
+===================================== */
+
+@media (max-width: 360px) {
+
+  .about {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .about h1 {
+    font-size: 20px;
+  }
+
+  .about h2 {
+    font-size: 23px;
+  }
+
+  .about h3 {
+    font-size: 12px;
+  }
+
+}
 /* =====================================
    COMPACT TECH STACK & SECURITY TOOLS
 ===================================== */
